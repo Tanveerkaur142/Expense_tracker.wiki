@@ -4,8 +4,8 @@ Expense Tracker is a web-based application that helps users manage their income,
 
 ### Features
 
--User Authentication (Login / Register)
--Add, Edit, Delete Transactions
+- User Authentication (Login / Register)
+- Add, Edit, Delete Transactions
 -Income & Expense Management
 -Savings Tracking
 -Monthly Financial Reports
