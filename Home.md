@@ -14,7 +14,7 @@ Currency Converter
 To-Do Integration
 Personalized Dashboard
 
-##Tech Stack
+## Tech Stack
 Frontend: HTML, CSS, JavaScript, Bootstrap
 Backend: Django (Python)
 Database: MySQL
