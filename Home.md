@@ -6,19 +6,19 @@ Expense Tracker is a web-based application that helps users manage their income,
 
 - User Authentication (Login / Register)
 - Add, Edit, Delete Transactions
--Income & Expense Management
--Savings Tracking
--Monthly Financial Reports
--Excel Export Feature
--Built-in Calculator
--Currency Converter
--To-Do Integration
--Personalized Dashboard
+- Income & Expense Management
+- Savings Tracking
+- Monthly Financial Reports
+- Excel Export Feature
+- Built-in Calculator
+- Currency Converter
+- To-Do Integration
+- Personalized Dashboard
 
 ## Tech Stack
 
--Frontend: HTML, CSS, JavaScript, Bootstrap
--Backend: Django (Python)
--Database: MySQL
--Additional Tools: Excel Export, Chart Visualization 
+- Frontend: HTML, CSS, JavaScript, Bootstrap
+- Backend: Django (Python)
+- Database: MySQL
+- Additional Tools: Excel Export, Chart Visualization 
 
